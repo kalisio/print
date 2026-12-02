@@ -1,6 +1,8 @@
 # meta-workspace version: 0.11.0
 # meta-workspace synced at: 2026-12-02T20:03:19.231Z
 
+packages:
+  - .
 shamefullyHoist: true
 catalog:
   '@automerge/automerge-repo': 2.4.0
